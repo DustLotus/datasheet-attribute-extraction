@@ -1,0 +1,91 @@
+﻿id,attribute,label,prediction,outcome
+L03,component_name,Serial NOR flash memory,FLASH MEMORY,correct
+L03,part_number,MX25V1635FM2I,MX25V1635FM2I,correct
+L03,voltage,2.3 to 3.6 V,2.3 to 3.6 V,correct
+L03,pin_count,8,8,correct
+L03,package_type,SOP-8 (200 mil),8-SOP (200mil),correct
+L03,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L07,component_name,Serial flash memory,Serial Flash Memory,correct
+L07,part_number,W25Q64JVSSIM,W25Q64JVSSIM,correct
+L07,voltage,2.7 to 3.6 V,2.7 to 3.6 V,correct
+L07,pin_count,8,8,correct
+L07,package_type,SOIC-8 208-mil,SOIC-8 208-mil,correct
+L07,temperature_range,-40 to 85 °C,NOT_STATED,missed
+L09,component_name,Switching regulator,Switching Regulators,correct
+L09,part_number,LT1070HVCT,LT1070HVCT,correct
+L09,voltage,3 to 60 V,3 to 60 V,skipped (unsure label)
+L09,pin_count,5,5,correct
+L09,package_type,TO-220-5,5-lead TO-220,correct
+L09,temperature_range,0 to 100 °C,0 to 100 °C,correct
+L16,component_name,H-bridge motor driver,H-Bridge Driver,correct
+L16,part_number,TPM8837E-DF4R,TPM8837E-DF4R,correct
+L16,voltage,2 to 11 V,2 to 11 V,correct
+L16,pin_count,8,8,correct
+L16,package_type,DFN2X2-8,DFN2X2-8,correct
+L16,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L17,component_name,4-channel 8-bit ADC with I2C-compatible interface,"4-Channel, 12-/10-/8-Bit ADC with I²C-Compatible Interface",correct
+L17,part_number,AD7999YRJZ-1500RL7,AD7999YRJZ-1500RL7,correct
+L17,voltage,2.7 to 5.5 V,2.7 to 5.5 V,correct
+L17,pin_count,8,8,correct
+L17,package_type,SOT-23-8,8-Lead SOT-23,correct
+L17,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L19,component_name,Power MOSFET gate driver,Power MOSFET Driver,correct
+L19,part_number,MCP1401T-E/OT,MCP1401T-E/OT,correct
+L19,voltage,4.5 to 18 V,4.5 to 18 V,correct
+L19,pin_count,5,5,correct
+L19,package_type,SOT-23-5,SOT-23-5,correct
+L19,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L21,component_name,Quad SPST CMOS analog switch,Quad SPST CMOS Analog Switches,correct
+L21,part_number,DG413DY-T1-E3,DG413DY-T1-E3,correct
+L21,voltage,5 to 44 V,5 to 44 V,skipped (unsure label)
+L21,pin_count,16,16,correct
+L21,package_type,SOIC-16,16-pin narrow SOIC,correct
+L21,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L23,component_name,Combination antenna,Combination Antennas,correct
+L23,part_number,GL9X1AX-SF,GL9X1AX-SF,correct
+L23,voltage,2.8 to 6.0 V,2.8 to 6.0 V,skipped (unsure label)
+L23,pin_count,NOT_APPLICABLE,NOT_APPLICABLE,skipped (unsure label)
+L23,package_type,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L23,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L25,component_name,LoRa modem module with MCU,Stand Alone LoRa™ Modem with MCU,correct
+L25,part_number,32001506CEU,32001506CEU,correct
+L25,voltage,1.9 to 3.6 V,1.9 to 3.6 V,correct
+L25,pin_count,52,NOT_STATED,skipped (unsure label)
+L25,package_type,LGA,LGA,correct
+L25,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L27,component_name,Full-duplex RS-485 transceiver,Full-Duplex RS-485 Transceivers,correct
+L27,part_number,SP491EN-L/TR,SP491,skipped (unsure label)
+L27,voltage,4.75 to 5.25 V,4.75 to 5.25 V,correct
+L27,pin_count,14,14,correct
+L27,package_type,NSOIC-14,14-pin NSOIC,correct
+L27,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L28,component_name,SP4T RF switch,Absorptive High Isolation SP4T Switch,correct
+L28,part_number,QPC6044TR13,QPC6044TR13,correct
+L28,voltage,2.7 to 5.5 V,2.7 to 5.5 V,correct
+L28,pin_count,24,24,correct
+L28,package_type,QFN-24 (4 x 4 mm),24-pin QFN,correct
+L28,temperature_range,-40 to 105 °C,-40 to 105 °C,correct
+L43,component_name,Quick acting surface mount fuse,Square Ceramic Surface Mount Quick Acting Fuse,correct
+L43,part_number,0679L9100-05,0679L9100-XX,skipped (unsure label)
+L43,voltage,125 VAC,125 V,correct
+L43,pin_count,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L43,package_type,2410,2410,correct
+L43,temperature_range,-55 to 125 °C,-55 to 125 °C,correct
+L47,component_name,20 mm coin cell battery retainer,Battery Retainer Contacts,correct
+L47,part_number,BC-2003-TR,BC-2003-TR,correct
+L47,voltage,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L47,pin_count,NOT_APPLICABLE,NOT_STATED,correct abstention
+L47,package_type,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L47,temperature_range,NOT_STATED,NOT_STATED,correct abstention
+L48,component_name,DC geared motor,DC geared motor,correct
+L48,part_number,MG16B-120-AB-00,MG16B-120-AB-00,correct
+L48,voltage,12 V,12 V,correct
+L48,pin_count,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L48,package_type,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L48,temperature_range,NOT_STATED,NOT_STATED,correct abstention
+L50,component_name,3-digit LCD glass,3 DIGIT LCD GLASS,correct
+L50,part_number,LCD-S301C31TR,LCD-S301C31TR,correct
+L50,voltage,5 VAC,5.0 VAC,correct
+L50,pin_count,24,24,correct
+L50,package_type,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L50,temperature_range,0 to 70 °C,0 to 70 °C,correct

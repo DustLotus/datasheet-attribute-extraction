@@ -1,0 +1,51 @@
+﻿id,file,manufacturer,part_number,component_type,pages,text_type,split,label_by_hand_first
+L01,pdfs/L01_Kingston-EMMC64G-TY29-5B101.pdf,Kingston Technology,EMMC64G-TY29-5B101,Compute and memory,23,text,test,yes
+L02,pdfs/L02_Lattice-LC4032V-75TN48C.pdf,Lattice Semiconductor Corporation,LC4032V-75TN48C,Compute and memory,103,text,test,no
+L03,pdfs/L03_Macronix-MX25V1635FM2I.pdf,Macronix,MX25V1635FM2I,Compute and memory,81,text,dev,no
+L04,pdfs/L04_NXP-MC9S12DP512CPVE.pdf,NXP USA Inc.,MC9S12DP512CPVE,Compute and memory,124,text,test,yes
+L05,pdfs/L05_Renesas-R7FA2L1AB2DFL-AA0.pdf,Renesas Electronics Corporation,R7FA2L1AB2DFL#AA0,Compute and memory,114,text,test,no
+L06,pdfs/L06_STMicroelectronics-STM32G071RBT6.pdf,STMicroelectronics,STM32G071RBT6,Compute and memory,136,text,test,no
+L07,pdfs/L07_Winbond-W25Q64JVSSIM-TR.pdf,Winbond Electronics,W25Q64JVSSIM TR,Compute and memory,78,text,dev,no
+L08,pdfs/L08_Allegro-A4970SLBTR-T.pdf,Allegro MicroSystems,A4970SLBTR-T,Power ICs,9,text,test,no
+L09,pdfs/L09_Analog-LT1070HVCT-PBF.pdf,Analog Devices Inc.,LT1070HVCT#PBF,Power ICs,12,text,dev,no
+L10,pdfs/L10_Diodes-AP22800HB-7.pdf,Diodes Incorporated,AP22800HB-7,Power ICs,14,text,test,yes
+L11,pdfs/L11_Power-INN3675C-H601-TL.pdf,Power Integrations,INN3675C-H601-TL,Power ICs,44,text,test,no
+L12,pdfs/L12_Rohm-BD433S5FP-CE2.pdf,Rohm Semiconductor,BD433S5FP-CE2,Power ICs,49,text,test,no
+L13,pdfs/L13_Texas-DRV8231DSGR.pdf,Texas Instruments,DRV8231DSGR,Power ICs,43,text,test,yes
+L14,pdfs/L14_Toshiba-TB67B008FTG-EL.pdf,Toshiba Semiconductor and Storage,"TB67B008FTG,EL",Power ICs,37,text,test,no
+L15,pdfs/L15_onsemi-NCP551SN33T1G.pdf,onsemi,NCP551SN33T1G,Power ICs,15,text,test,no
+L16,pdfs/L16_3PEAK-TPM8837E-DF4R.pdf,3PEAK,TPM8837E-DF4R,Power ICs,18,text,dev,yes
+L17,pdfs/L17_Analog-AD7999YRJZ-1500RL7.pdf,Analog Devices Inc.,AD7999YRJZ-1500RL7,Analog and mixed signal,27,text,dev,no
+L18,pdfs/L18_Texas-TPS48100QDGXRQ1.pdf,Texas Instruments,TPS48100QDGXRQ1,Analog and mixed signal,37,text,test,no
+L19,pdfs/L19_Microchip-MCP1401T-E-OT.pdf,Microchip Technology,MCP1401T-E/OT,Power ICs,23,text,dev,yes
+L20,pdfs/L20_Nexperia-74LVC1GU04GW-125.pdf,Nexperia USA Inc.,"74LVC1GU04GW,125",Analog and mixed signal,20,text,test,no
+L21,pdfs/L21_Vishay-DG413DY-T1-E3.pdf,Vishay Siliconix,DG413DY-T1-E3,Analog and mixed signal,14,text,dev,no
+L22,pdfs/L22_Espressif-ESP8684-MINI-1-H4X.pdf,Espressif Systems,ESP8684-MINI-1-H4X,Interface and RF,40,text,test,no
+L23,pdfs/L23_Amphenol-GL9X1AX-SF.pdf,Amphenol PCTEL,GL9X1AX-SF,Interface and RF,5,text,dev,no
+L24,pdfs/L24_Fanstel-BT832.pdf,Fanstel Corp.,BT832,Interface and RF,23,text,test,no
+L25,pdfs/L25_MIPOT-32001506CEU.pdf,MIPOT,32001506CEU,Interface and RF,13,text,dev,no
+L26,pdfs/L26_NXP-MML09211HT1.pdf,NXP USA Inc.,MML09211HT1,Interface and RF,20,text,test,yes
+L27,pdfs/L27_MaxLinear-SP491EEN-L-TR.pdf,"MaxLinear, Inc.",SP491EEN-L/TR,Interface and RF,13,text,dev,no
+L28,pdfs/L28_Qorvo-QPC6044TR13.pdf,Qorvo,QPC6044TR13,Interface and RF,12,text,dev,no
+L29,pdfs/L29_Infineon-CYUSB3064-BZXC.pdf,Infineon Technologies,CYUSB3064-BZXC,Interface and RF,52,text,test,yes
+L30,pdfs/L30_Cree-CLM3C-WKW-CWBYA453.pdf,Cree LED,CLM3C-WKW-CWBYA453,Discrete semiconductors,12,text,test,no
+L31,pdfs/L31_MCC-SM5819L2-TP.pdf,MCC (Micro Commercial Components),SM5819L2-TP,Discrete semiconductors,3,text,test,no
+L32,pdfs/L32_Nexperia-BAT54VV-115.pdf,Nexperia USA Inc.,"BAT54VV,115",Discrete semiconductors,8,text,test,yes
+L33,pdfs/L33_Renesas-PS2705A-1-F3-A.pdf,Renesas Electronics Corporation,PS2705A-1-F3-A,Discrete semiconductors,16,text,test,no
+L34,pdfs/L34_Toshiba-TPN2R304PL-L1Q.pdf,Toshiba Semiconductor and Storage,"TPN2R304PL,L1Q",Discrete semiconductors,9,text,test,no
+L35,pdfs/L35_Sensirion-SHT30-DIS-B2.5KS.pdf,Sensirion AG,SHT30-DIS-B2.5KS,Sensors,22,text,test,yes
+L36,pdfs/L36_STMicroelectronics-LSM6DSV32XTR.pdf,STMicroelectronics,LSM6DSV32XTR,Sensors,12,text,test,no
+L37,pdfs/L37_Vishay-TSSP93038DF1PZA.pdf,Vishay Semiconductor Opto Division,TSSP93038DF1PZA,Sensors,11,text,test,no
+L38,pdfs/L38_onsemi-NOIX1SF012KB-LTI.pdf,onsemi,NOIX1SF012KB-LTI,Sensors,53,text,test,yes
+L39,pdfs/L39_Rohm-PMR18EZPFU6L00.pdf,Rohm Semiconductor,PMR18EZPFU6L00,Resistors,10,text,test,no
+L40,pdfs/L40_YAGEO-YC124-JR-0747RL.pdf,YAGEO,YC124-JR-0747RL,Resistors,12,text,test,no
+L41,pdfs/L41_KEMET-PME271Y422MR30.pdf,KEMET,PME271Y422MR30,Capacitors,12,text,test,yes
+L42,pdfs/L42_Taiyo-TMK105BJ104KV-F.pdf,Taiyo Yuden,TMK105BJ104KV-F,Capacitors,3,text,test,no
+L43,pdfs/L43_Bel-0679L9100-05.pdf,Bel Fuse Inc.,0679L9100-05,Other passives and protection,4,text,dev,no
+L44,pdfs/L44_Jauch-Q-0-032768-JTX310-12-5-20-T1-HMR-50K-LF.pdf,Jauch Quartz,"Q 0,032768-JTX310-12,5-20-T1-HMR-50K-LF",Other passives and protection,2,text,test,yes
+L45,pdfs/L45_Kycon-GMJXHT-MM-S-88.pdf,"Kycon, Inc.",GMJXHT-MM-S-88,Connectors,1,image only,test,no
+L46,pdfs/L46_TE-1-1932000-4.pdf,TE Connectivity AMP Connectors,1-1932000-4,Connectors,4,image only,test,no
+L47,pdfs/L47_MPD-BC-2003-TR.pdf,MPD (Memory Protection Devices),BC-2003-TR,Batteries,32,text,dev,yes
+L48,pdfs/L48_Nidec-MG16B-120-AB-00.pdf,Nidec Components,MG16B-120-AB-00,DC motors,2,text,dev,no
+L49,pdfs/L49_Alps-SKRKAHE020.pdf,Alps Alpine,SKRKAHE020,Electromechanical and displays,6,text,test,no
+L50,pdfs/L50_Lumex-LCD-S301C31TR.pdf,Lumex Opto/Components Inc.,LCD-S301C31TR,Electromechanical and displays,1,image only,dev,no

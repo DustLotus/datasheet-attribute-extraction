@@ -1,0 +1,19 @@
+﻿date,approach,version,split,precision,recall,f1,name_f1,seconds_per_doc,cost_per_doc_usd,predictions,note
+2026-11-28 23:02,A,A1,dev,0.644,0.500,0.563,0.414,0.399,0.0000,approach_a_A1_dev.jsonl,first version
+2026-11-28 23:04,A,A2,dev,0.765,0.672,0.716,0.621,0.508,0.0000,approach_a_A2_dev.jsonl,"A2: name, part number, package, voltage and temperature fixes from dev errors"
+2026-11-28 23:05,A,A3,dev,0.784,0.690,0.734,0.621,0.419,0.0000,approach_a_A3_dev.jsonl,A3: no package names or standards as part numbers; names with measurements or sentences score lower
+2026-11-28 23:13,A,A4,dev,0.902,0.793,0.844,0.621,0.343,0.0000,approach_a_A4_dev.jsonl,"A4: PDF + target part number; target row used for package, pins, temperature, voltage"
+2026-11-28 23:14,A,A5,dev,0.960,0.828,0.889,0.621,0.478,0.0000,approach_a_A5_dev.jsonl,A5: SOT-23 is not 23 pins; no guessed part number when the target is not printed
+2026-11-29 20:18,A,A5,dev,0.962,0.879,0.919,0.621,0.453,0.0000,approach_a_A5_dev.jsonl,Rerun after L07 was replaced (28 Nov) and labels settled (29 Nov); same code
+2026-11-29 23:49,A,A5,dev,0.943,0.862,0.901,0.621,0.385,0.0000,approach_a_A5_dev.jsonl,"Rescore after rule D12 (also_correct = only the target's own answer, 29 Nov); same code"
+2026-11-30 01:04,B,B1,dev,0.944,0.879,0.911,0.897,21.797,0.0138,approach_b_B1_dev.jsonl,"B1: first run, 8 selected pages as text | model gemini-3.8-flash"
+2026-11-30 01:11,C,C1,dev,0.965,0.948,0.957,0.933,28.616,0.0185,approach_c_C1_dev.jsonl,"C1: first run, the same 8 pages as images (110 dpi) | model gemini-3.8-flash"
+2026-11-30 01:17,B,B2,dev,0.943,0.862,0.901,0.897,20.446,0.0134,approach_b_B2_dev.jsonl,B2: prompt v2 (keep the pin count in package names) | model gemini-3.8-flash
+2026-11-30 01:22,C,C2,dev,0.947,0.931,0.939,1.000,17.152,0.0127,approach_c_C2_dev.jsonl,C2: prompt v2 (keep the pin count in package names) | model gemini-3.8-flash
+2026-11-30 01:23,B,B1,dev,0.963,0.897,0.929,0.897,21.797,0.0138,approach_b_B1_dev.jsonl,Rescored after the package-name matching fix in score.py (30 Nov); same answers | model gemini-3.8-flash
+2026-11-30 01:23,C,C1,dev,0.965,0.948,0.957,0.933,28.616,0.0185,approach_c_C1_dev.jsonl,Rescored after the package-name matching fix in score.py (30 Nov); same answers | model gemini-3.8-flash
+2026-11-30 01:23,B,B2,dev,1.000,0.914,0.955,0.897,20.446,0.0134,approach_b_B2_dev.jsonl,Rescored after the package-name matching fix in score.py (30 Nov); same answers | model gemini-3.8-flash
+2026-11-30 01:23,C,C2,dev,1.000,0.983,0.991,1.000,17.152,0.0127,approach_c_C2_dev.jsonl,Rescored after the package-name matching fix in score.py (30 Nov); same answers | model gemini-3.8-flash
+2026-11-30 01:32,A,A5,test,0.766,0.651,0.704,0.576,0.468,0.0000,approach_a_A5_test.jsonl,Phase 6: single test run
+2026-11-30 01:53,B,B2,test,0.920,0.870,0.894,0.836,36.372,0.0209,approach_b_B2_test.jsonl,Phase 6: single test run | model gemini-3.8-flash
+2026-11-30 02:09,C,C2,test,0.930,0.904,0.917,0.912,28.195,0.0170,approach_c_C2_test.jsonl,Phase 6: single test run | model gemini-3.8-flash

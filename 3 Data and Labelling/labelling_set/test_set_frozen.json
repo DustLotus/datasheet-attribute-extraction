@@ -1,0 +1,1484 @@
+{
+ "date": "2026-11-30",
+ "note": "Frozen after the full label check, the 30 Nov review and rule D12 (labels v1.1). Before approaches B and C are built.",
+ "sha256": "a409d50ff0e43b7dba4891d483546a0f5f331a9f39cce5c2e56e0f7c5bfb96c5",
+ "columns": [
+  "id",
+  "attribute",
+  "value",
+  "also_correct",
+  "unsure"
+ ],
+ "rows": [
+  [
+   "L01",
+   "component_name",
+   "eMMC 5.1 embedded flash memory",
+   "Embedded MultiMediaCard; managed NAND flash",
+   "no"
+  ],
+  [
+   "L01",
+   "package_type",
+   "FBGA153",
+   "BGA-153; FBGA-153",
+   "no"
+  ],
+  [
+   "L01",
+   "part_number",
+   "EMMC64G-TY29-5B101",
+   "",
+   "no"
+  ],
+  [
+   "L01",
+   "pin_count",
+   "153",
+   "",
+   "no"
+  ],
+  [
+   "L01",
+   "temperature_range",
+   "-25 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L01",
+   "voltage",
+   "3.3 V",
+   "",
+   "no"
+  ],
+  [
+   "L02",
+   "component_name",
+   "CPLD",
+   "High density PLD; programmable logic device",
+   "no"
+  ],
+  [
+   "L02",
+   "package_type",
+   "TQFP-48",
+   "TQFP48; 48 TQFP",
+   "no"
+  ],
+  [
+   "L02",
+   "part_number",
+   "LC4032V-75TN48C",
+   "",
+   "no"
+  ],
+  [
+   "L02",
+   "pin_count",
+   "48",
+   "",
+   "no"
+  ],
+  [
+   "L02",
+   "temperature_range",
+   "0 to 90 °C",
+   "",
+   "no"
+  ],
+  [
+   "L02",
+   "voltage",
+   "3.0 to 3.6 V",
+   "",
+   "no"
+  ],
+  [
+   "L04",
+   "component_name",
+   "16-bit HCS12 microcontroller",
+   "HCS12 MCU; MC9S12DP512",
+   "no"
+  ],
+  [
+   "L04",
+   "package_type",
+   "LQFP-112",
+   "112-LQFP; LQFP112",
+   "no"
+  ],
+  [
+   "L04",
+   "part_number",
+   "MC9S12DP512",
+   "MC9S12DP512CPVE; MC9S12DP512CPV",
+   "no"
+  ],
+  [
+   "L04",
+   "pin_count",
+   "112",
+   "",
+   "no"
+  ],
+  [
+   "L04",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L04",
+   "voltage",
+   "4.5 to 5.25 V",
+   "",
+   "no"
+  ],
+  [
+   "L05",
+   "component_name",
+   "Arm Cortex-M23 microcontroller",
+   "48 MHz Arm Cortex-M23 MCU",
+   "no"
+  ],
+  [
+   "L05",
+   "package_type",
+   "LQFP-48",
+   "PLQP0048KB-B; LQFP48",
+   "no"
+  ],
+  [
+   "L05",
+   "part_number",
+   "R7FA2L1AB2DFL",
+   "R7FA2L1AB2DFL#AA0",
+   "no"
+  ],
+  [
+   "L05",
+   "pin_count",
+   "48",
+   "",
+   "no"
+  ],
+  [
+   "L05",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L05",
+   "voltage",
+   "1.6 to 5.5 V",
+   "",
+   "no"
+  ],
+  [
+   "L06",
+   "component_name",
+   "Arm Cortex-M0+ 32-bit MCU",
+   "",
+   "no"
+  ],
+  [
+   "L06",
+   "package_type",
+   "LQFP64",
+   "",
+   "no"
+  ],
+  [
+   "L06",
+   "part_number",
+   "STM32G071RBT6",
+   "STM32G071RB",
+   "no"
+  ],
+  [
+   "L06",
+   "pin_count",
+   "64",
+   "",
+   "no"
+  ],
+  [
+   "L06",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L06",
+   "voltage",
+   "1.7 to 3.6 V",
+   "",
+   "no"
+  ],
+  [
+   "L08",
+   "component_name",
+   "Dual full-bridge PWM motor driver",
+   "Stepper motor driver",
+   "no"
+  ],
+  [
+   "L08",
+   "package_type",
+   "24-pin batwing SOICW",
+   "SOIC-24 wide; 24-pin batwing wide SOIC; LB; SOICW-24",
+   "no"
+  ],
+  [
+   "L08",
+   "part_number",
+   "A4970SLBTR-T",
+   "",
+   "no"
+  ],
+  [
+   "L08",
+   "pin_count",
+   "24",
+   "",
+   "no"
+  ],
+  [
+   "L08",
+   "temperature_range",
+   "-20 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L08",
+   "voltage",
+   "7.45 to 45 V",
+   "",
+   "yes"
+  ],
+  [
+   "L10",
+   "component_name",
+   "Load switch",
+   "N-channel load switch; AP22800",
+   "no"
+  ],
+  [
+   "L10",
+   "package_type",
+   "U-DFN2116-8",
+   "DFN-8",
+   "no"
+  ],
+  [
+   "L10",
+   "part_number",
+   "AP22800HB-7",
+   "AP22800",
+   "no"
+  ],
+  [
+   "L10",
+   "pin_count",
+   "8",
+   "",
+   "no"
+  ],
+  [
+   "L10",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L10",
+   "voltage",
+   "1.5 to 5.5 V",
+   "",
+   "no"
+  ],
+  [
+   "L11",
+   "component_name",
+   "Off-line CV/CC flyback switcher IC",
+   "Flyback switcher IC",
+   "no"
+  ],
+  [
+   "L11",
+   "package_type",
+   "InSOP-24D",
+   "",
+   "no"
+  ],
+  [
+   "L11",
+   "part_number",
+   "INN3675C",
+   "INN3675C-H601-TL",
+   "no"
+  ],
+  [
+   "L11",
+   "pin_count",
+   "24",
+   "",
+   "yes"
+  ],
+  [
+   "L11",
+   "temperature_range",
+   "-40 to 105 °C",
+   "",
+   "no"
+  ],
+  [
+   "L11",
+   "voltage",
+   "85 to 265 VAC",
+   "",
+   "yes"
+  ],
+  [
+   "L12",
+   "component_name",
+   "Fixed output LDO regulator",
+   "LDO regulator",
+   "no"
+  ],
+  [
+   "L12",
+   "package_type",
+   "TO252-3",
+   "TO-252-3; DPAK",
+   "no"
+  ],
+  [
+   "L12",
+   "part_number",
+   "BD433S5FP-CE2",
+   "",
+   "no"
+  ],
+  [
+   "L12",
+   "pin_count",
+   "3",
+   "",
+   "yes"
+  ],
+  [
+   "L12",
+   "temperature_range",
+   "-40 to 150 °C",
+   "",
+   "no"
+  ],
+  [
+   "L12",
+   "voltage",
+   "3.0 to 42 V",
+   "",
+   "no"
+  ],
+  [
+   "L13",
+   "component_name",
+   "Brushed DC motor driver",
+   "H-bridge motor driver; DRV8231",
+   "no"
+  ],
+  [
+   "L13",
+   "package_type",
+   "WSON-8",
+   "8-pin WSON; DSG",
+   "no"
+  ],
+  [
+   "L13",
+   "part_number",
+   "DRV8231DSGR",
+   "DRV8231",
+   "no"
+  ],
+  [
+   "L13",
+   "pin_count",
+   "8",
+   "",
+   "no"
+  ],
+  [
+   "L13",
+   "temperature_range",
+   "-40 to 125 °C",
+   "",
+   "no"
+  ],
+  [
+   "L13",
+   "voltage",
+   "4.5 to 33 V",
+   "",
+   "no"
+  ],
+  [
+   "L14",
+   "component_name",
+   "Sensorless PWM driver for 3-phase brushless motors",
+   "3-phase BLDC motor driver",
+   "no"
+  ],
+  [
+   "L14",
+   "package_type",
+   "WQFN24",
+   "WQFN-24; P-WQFN24-0404-0.50-004",
+   "no"
+  ],
+  [
+   "L14",
+   "part_number",
+   "TB67B008FTG",
+   "TB67B008FTG,EL",
+   "no"
+  ],
+  [
+   "L14",
+   "pin_count",
+   "24",
+   "",
+   "no"
+  ],
+  [
+   "L14",
+   "temperature_range",
+   "-40 to 105 °C",
+   "",
+   "no"
+  ],
+  [
+   "L14",
+   "voltage",
+   "5.5 to 22 V",
+   "4 to 22 V",
+   "no"
+  ],
+  [
+   "L15",
+   "component_name",
+   "Low-dropout voltage regulator",
+   "",
+   "no"
+  ],
+  [
+   "L15",
+   "package_type",
+   "TSOP-5",
+   "SOT23-5; SC59-5",
+   "no"
+  ],
+  [
+   "L15",
+   "part_number",
+   "NCP551SN33T1G",
+   "",
+   "no"
+  ],
+  [
+   "L15",
+   "pin_count",
+   "5",
+   "",
+   "no"
+  ],
+  [
+   "L15",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L15",
+   "voltage",
+   "0 to 12 V",
+   "",
+   "no"
+  ],
+  [
+   "L18",
+   "component_name",
+   "Smart high-side driver",
+   "Back-to-back MOSFET smart high-side driver; high side driver",
+   "no"
+  ],
+  [
+   "L18",
+   "package_type",
+   "VSSOP-19",
+   "VSSOP (DGX); DGX",
+   "no"
+  ],
+  [
+   "L18",
+   "part_number",
+   "TPS48100QDGXRQ1",
+   "TPS48100-Q1",
+   "no"
+  ],
+  [
+   "L18",
+   "pin_count",
+   "19",
+   "",
+   "no"
+  ],
+  [
+   "L18",
+   "temperature_range",
+   "-40 to 125 °C",
+   "",
+   "no"
+  ],
+  [
+   "L18",
+   "voltage",
+   "3.5 to 95 V",
+   "",
+   "no"
+  ],
+  [
+   "L20",
+   "component_name",
+   "Single unbuffered inverter",
+   "Unbuffered inverter",
+   "no"
+  ],
+  [
+   "L20",
+   "package_type",
+   "TSSOP5",
+   "SOT353-1; TSSOP-5",
+   "no"
+  ],
+  [
+   "L20",
+   "part_number",
+   "74LVC1GU04GW",
+   "74LVC1GU04GW,125",
+   "no"
+  ],
+  [
+   "L20",
+   "pin_count",
+   "5",
+   "",
+   "no"
+  ],
+  [
+   "L20",
+   "temperature_range",
+   "-40 to 125 °C",
+   "",
+   "no"
+  ],
+  [
+   "L20",
+   "voltage",
+   "1.65 to 5.5 V",
+   "",
+   "no"
+  ],
+  [
+   "L22",
+   "component_name",
+   "Wi-Fi and Bluetooth 5 module",
+   "2.4 GHz Wi-Fi and Bluetooth LE module; Wi-Fi module",
+   "no"
+  ],
+  [
+   "L22",
+   "package_type",
+   "NOT_STATED",
+   "",
+   "yes"
+  ],
+  [
+   "L22",
+   "part_number",
+   "ESP8684-MINI-1-H4X",
+   "",
+   "no"
+  ],
+  [
+   "L22",
+   "pin_count",
+   "53",
+   "48",
+   "yes"
+  ],
+  [
+   "L22",
+   "temperature_range",
+   "-40 to 105 °C",
+   "",
+   "no"
+  ],
+  [
+   "L22",
+   "voltage",
+   "3.0 to 3.6 V",
+   "",
+   "no"
+  ],
+  [
+   "L24",
+   "component_name",
+   "Bluetooth 5 module",
+   "Bluetooth Low Energy module",
+   "no"
+  ],
+  [
+   "L24",
+   "package_type",
+   "Castellated/LGA module",
+   "LGA; castellated",
+   "yes"
+  ],
+  [
+   "L24",
+   "part_number",
+   "BT832",
+   "",
+   "no"
+  ],
+  [
+   "L24",
+   "pin_count",
+   "40",
+   "",
+   "yes"
+  ],
+  [
+   "L24",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L24",
+   "voltage",
+   "1.7 to 3.6 V",
+   "",
+   "no"
+  ],
+  [
+   "L26",
+   "component_name",
+   "RF low noise amplifier",
+   "LNA; E-pHEMT LNA",
+   "no"
+  ],
+  [
+   "L26",
+   "package_type",
+   "DFN-8",
+   "DFN 2x2-8; DFN 2x2; 2 mm DFN",
+   "no"
+  ],
+  [
+   "L26",
+   "part_number",
+   "MML09211HT1",
+   "",
+   "no"
+  ],
+  [
+   "L26",
+   "pin_count",
+   "8",
+   "",
+   "no"
+  ],
+  [
+   "L26",
+   "temperature_range",
+   "max 175 °C",
+   "",
+   "no"
+  ],
+  [
+   "L26",
+   "voltage",
+   "5 V",
+   "",
+   "no"
+  ],
+  [
+   "L29",
+   "component_name",
+   "USB 3.0 camera controller",
+   "MIPI CSI-2 to USB 3.0 bridge; CYUSB306X",
+   "no"
+  ],
+  [
+   "L29",
+   "package_type",
+   "BGA-121",
+   "121-ball BGA; BGA",
+   "no"
+  ],
+  [
+   "L29",
+   "part_number",
+   "CYUSB3064-BZXC",
+   "CYUSB3064",
+   "no"
+  ],
+  [
+   "L29",
+   "pin_count",
+   "121",
+   "",
+   "no"
+  ],
+  [
+   "L29",
+   "temperature_range",
+   "0 to 70 °C",
+   "",
+   "no"
+  ],
+  [
+   "L29",
+   "voltage",
+   "1.15 to 1.25 V",
+   "",
+   "no"
+  ],
+  [
+   "L30",
+   "component_name",
+   "White SMD LED",
+   "SMD LED; PLCC2 LED",
+   "no"
+  ],
+  [
+   "L30",
+   "package_type",
+   "PLCC2",
+   "PLCC-2",
+   "no"
+  ],
+  [
+   "L30",
+   "part_number",
+   "CLM3C-WKW",
+   "CLM3C-WKW-CWBYA453",
+   "yes"
+  ],
+  [
+   "L30",
+   "pin_count",
+   "2",
+   "",
+   "no"
+  ],
+  [
+   "L30",
+   "temperature_range",
+   "-40 to 100 °C",
+   "",
+   "no"
+  ],
+  [
+   "L30",
+   "voltage",
+   "3.2 V",
+   "",
+   "no"
+  ],
+  [
+   "L31",
+   "component_name",
+   "Schottky barrier rectifier",
+   "Schottky diode",
+   "no"
+  ],
+  [
+   "L31",
+   "package_type",
+   "DFN1006-2",
+   "",
+   "no"
+  ],
+  [
+   "L31",
+   "part_number",
+   "SM5819L2",
+   "SM5819L2-TP",
+   "no"
+  ],
+  [
+   "L31",
+   "pin_count",
+   "2",
+   "",
+   "no"
+  ],
+  [
+   "L31",
+   "temperature_range",
+   "-55 to 150 °C",
+   "",
+   "no"
+  ],
+  [
+   "L31",
+   "voltage",
+   "40 V",
+   "",
+   "no"
+  ],
+  [
+   "L32",
+   "component_name",
+   "Schottky barrier triple diode",
+   "Triple Schottky diode; BAT54VV",
+   "no"
+  ],
+  [
+   "L32",
+   "package_type",
+   "SOT666",
+   "",
+   "no"
+  ],
+  [
+   "L32",
+   "part_number",
+   "BAT54VV",
+   "BAT54VV,115",
+   "no"
+  ],
+  [
+   "L32",
+   "pin_count",
+   "6",
+   "",
+   "no"
+  ],
+  [
+   "L32",
+   "temperature_range",
+   "-65 to 125 °C",
+   "",
+   "no"
+  ],
+  [
+   "L32",
+   "voltage",
+   "30 V",
+   "",
+   "no"
+  ],
+  [
+   "L33",
+   "component_name",
+   "Photocoupler",
+   "SOP photocoupler; optocoupler",
+   "no"
+  ],
+  [
+   "L33",
+   "package_type",
+   "SOP",
+   "4-pin SOP",
+   "no"
+  ],
+  [
+   "L33",
+   "part_number",
+   "PS2705A-1-F3-A",
+   "PS2705A-1",
+   "no"
+  ],
+  [
+   "L33",
+   "pin_count",
+   "4",
+   "",
+   "no"
+  ],
+  [
+   "L33",
+   "temperature_range",
+   "-55 to 100 °C",
+   "",
+   "no"
+  ],
+  [
+   "L33",
+   "voltage",
+   "3750 VAC",
+   "",
+   "no"
+  ],
+  [
+   "L34",
+   "component_name",
+   "N-channel MOSFET",
+   "",
+   "no"
+  ],
+  [
+   "L34",
+   "package_type",
+   "TSON Advance",
+   "2-3X1S",
+   "no"
+  ],
+  [
+   "L34",
+   "part_number",
+   "TPN2R304PL",
+   "",
+   "no"
+  ],
+  [
+   "L34",
+   "pin_count",
+   "8",
+   "",
+   "no"
+  ],
+  [
+   "L34",
+   "temperature_range",
+   "max 175 °C",
+   "",
+   "no"
+  ],
+  [
+   "L34",
+   "voltage",
+   "40 V",
+   "",
+   "no"
+  ],
+  [
+   "L35",
+   "component_name",
+   "Digital humidity and temperature sensor",
+   "Humidity & temperature sensor; SHT30",
+   "no"
+  ],
+  [
+   "L35",
+   "package_type",
+   "DFN-8",
+   "8-pin DFN",
+   "no"
+  ],
+  [
+   "L35",
+   "part_number",
+   "SHT30-DIS-B2.5KS",
+   "SHT30; SHT30-DIS",
+   "no"
+  ],
+  [
+   "L35",
+   "pin_count",
+   "8",
+   "",
+   "no"
+  ],
+  [
+   "L35",
+   "temperature_range",
+   "-40 to 125 °C",
+   "",
+   "no"
+  ],
+  [
+   "L35",
+   "voltage",
+   "2.15 to 5.5 V",
+   "",
+   "no"
+  ],
+  [
+   "L36",
+   "component_name",
+   "6-axis IMU",
+   "3-axis accelerometer and 3-axis gyroscope",
+   "no"
+  ],
+  [
+   "L36",
+   "package_type",
+   "LGA-14L",
+   "LGA-14",
+   "no"
+  ],
+  [
+   "L36",
+   "part_number",
+   "LSM6DSV32XTR",
+   "LSM6DSV32X",
+   "no"
+  ],
+  [
+   "L36",
+   "pin_count",
+   "14",
+   "",
+   "no"
+  ],
+  [
+   "L36",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L36",
+   "voltage",
+   "1.71 to 3.6 V",
+   "",
+   "no"
+  ],
+  [
+   "L37",
+   "component_name",
+   "IR sensor module",
+   "Infrared detector module",
+   "no"
+  ],
+  [
+   "L37",
+   "package_type",
+   "Minimold",
+   "",
+   "no"
+  ],
+  [
+   "L37",
+   "part_number",
+   "TSSP93038DF1PZA",
+   "",
+   "no"
+  ],
+  [
+   "L37",
+   "pin_count",
+   "3",
+   "",
+   "no"
+  ],
+  [
+   "L37",
+   "temperature_range",
+   "-25 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L37",
+   "voltage",
+   "2.0 to 3.6 V",
+   "",
+   "no"
+  ],
+  [
+   "L38",
+   "component_name",
+   "Global shutter CMOS image sensor",
+   "CMOS image sensor; XGS 12000",
+   "no"
+  ],
+  [
+   "L38",
+   "package_type",
+   "CLGA-163",
+   "163-pin CLGA; CLGA163",
+   "no"
+  ],
+  [
+   "L38",
+   "part_number",
+   "NOIX1SF012KB",
+   "NOIX1SF012KB-LTI; XGS 12000",
+   "no"
+  ],
+  [
+   "L38",
+   "pin_count",
+   "163",
+   "",
+   "no"
+  ],
+  [
+   "L38",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L38",
+   "voltage",
+   "1.2 V",
+   "",
+   "no"
+  ],
+  [
+   "L39",
+   "component_name",
+   "Metal plate shunt resistor",
+   "Shunt resistor",
+   "no"
+  ],
+  [
+   "L39",
+   "package_type",
+   "NOT_STATED",
+   "",
+   "yes"
+  ],
+  [
+   "L39",
+   "part_number",
+   "PMR18EZP",
+   "PMR18EZPFU6L00",
+   "no"
+  ],
+  [
+   "L39",
+   "pin_count",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L39",
+   "temperature_range",
+   "-55 to 155 °C",
+   "",
+   "yes"
+  ],
+  [
+   "L39",
+   "voltage",
+   "NOT_STATED",
+   "",
+   "no"
+  ],
+  [
+   "L40",
+   "component_name",
+   "Array chip resistor",
+   "Chip resistor array",
+   "no"
+  ],
+  [
+   "L40",
+   "package_type",
+   "124",
+   "4 x 0402",
+   "yes"
+  ],
+  [
+   "L40",
+   "part_number",
+   "YC124",
+   "YC124-JR-0747RL",
+   "no"
+  ],
+  [
+   "L40",
+   "pin_count",
+   "NOT_APPLICABLE",
+   "8",
+   "yes"
+  ],
+  [
+   "L40",
+   "temperature_range",
+   "-55 to 155 °C",
+   "",
+   "yes"
+  ],
+  [
+   "L40",
+   "voltage",
+   "25 V",
+   "",
+   "no"
+  ],
+  [
+   "L41",
+   "component_name",
+   "Class Y2 EMI suppression capacitor",
+   "AC line EMI suppression capacitor; PME271Y",
+   "no"
+  ],
+  [
+   "L41",
+   "package_type",
+   "NOT_STATED",
+   "",
+   "no"
+  ],
+  [
+   "L41",
+   "part_number",
+   "PME271Y422M",
+   "PME271Y422MR30; PME271Y",
+   "no"
+  ],
+  [
+   "L41",
+   "pin_count",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L41",
+   "temperature_range",
+   "-40 to 100 °C",
+   "",
+   "no"
+  ],
+  [
+   "L41",
+   "voltage",
+   "250 VAC",
+   "",
+   "no"
+  ],
+  [
+   "L42",
+   "component_name",
+   "Multilayer ceramic capacitor",
+   "",
+   "no"
+  ],
+  [
+   "L42",
+   "package_type",
+   "0402",
+   "1005",
+   "no"
+  ],
+  [
+   "L42",
+   "part_number",
+   "TMK105BJ104KV-F",
+   "MLAST105SB5104KFNA01",
+   "no"
+  ],
+  [
+   "L42",
+   "pin_count",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L42",
+   "temperature_range",
+   "-55 to 85 °C",
+   "-25 to 85 °C",
+   "no"
+  ],
+  [
+   "L42",
+   "voltage",
+   "25 V",
+   "",
+   "no"
+  ],
+  [
+   "L44",
+   "component_name",
+   "32.768 kHz SMD quartz crystal",
+   "Automotive SMD crystal; JTX310",
+   "no"
+  ],
+  [
+   "L44",
+   "package_type",
+   "NOT_STATED",
+   "",
+   "no"
+  ],
+  [
+   "L44",
+   "part_number",
+   "JTX310",
+   "Q 0.032768-JTX310-12.5-20-T1-HMR-50K-LF; Q 0,032768-JTX310-12,5-20-T1-HMR-50K-LF",
+   "no"
+  ],
+  [
+   "L44",
+   "pin_count",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L44",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L44",
+   "voltage",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L45",
+   "component_name",
+   "Modular jack 8P8C",
+   "RJ45 jack; mod jack",
+   "no"
+  ],
+  [
+   "L45",
+   "package_type",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L45",
+   "part_number",
+   "GMJXHT-MM-S-88",
+   "",
+   "no"
+  ],
+  [
+   "L45",
+   "pin_count",
+   "8",
+   "",
+   "no"
+  ],
+  [
+   "L45",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L45",
+   "voltage",
+   "125 V",
+   "",
+   "no"
+  ],
+  [
+   "L46",
+   "component_name",
+   "DDR3 DIMM socket",
+   "Vertical DDR3 DIMM socket assembly",
+   "no"
+  ],
+  [
+   "L46",
+   "package_type",
+   "NOT_APPLICABLE",
+   "",
+   "no"
+  ],
+  [
+   "L46",
+   "part_number",
+   "1932000",
+   "1-1932000-4",
+   "yes"
+  ],
+  [
+   "L46",
+   "pin_count",
+   "240",
+   "",
+   "no"
+  ],
+  [
+   "L46",
+   "temperature_range",
+   "NOT_STATED",
+   "",
+   "no"
+  ],
+  [
+   "L46",
+   "voltage",
+   "NOT_STATED",
+   "",
+   "no"
+  ],
+  [
+   "L49",
+   "component_name",
+   "Tactile switch",
+   "TACT switch",
+   "no"
+  ],
+  [
+   "L49",
+   "package_type",
+   "NOT_APPLICABLE",
+   "",
+   "yes"
+  ],
+  [
+   "L49",
+   "part_number",
+   "SKRKAHE020",
+   "",
+   "no"
+  ],
+  [
+   "L49",
+   "pin_count",
+   "NOT_STATED",
+   "",
+   "yes"
+  ],
+  [
+   "L49",
+   "temperature_range",
+   "-40 to 85 °C",
+   "",
+   "no"
+  ],
+  [
+   "L49",
+   "voltage",
+   "1 to 12 V",
+   "",
+   "no"
+  ]
+ ]
+}

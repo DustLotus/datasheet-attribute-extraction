@@ -1,0 +1,211 @@
+﻿id,attribute,label,prediction,outcome
+L01,component_name,eMMC 5.1 embedded flash memory,Embedded Multi-Media Card,correct
+L01,part_number,EMMC64G-TY29-5B101,EMMC64G-TY29-5B101,correct
+L01,voltage,3.3 V,3.3 V,correct
+L01,pin_count,153,153,correct
+L01,package_type,FBGA153,FBGA153,correct
+L01,temperature_range,-25 to 85 °C,25 to 85 °C,wrong value
+L02,component_name,CPLD,FPGA-DS-02091-23.6,wrong value
+L02,part_number,LC4032V-75TN48C,LC4032V-75TN48C,correct
+L02,voltage,3.0 to 3.6 V,0.5 to 2.5 V,wrong value
+L02,pin_count,48,132,wrong value
+L02,package_type,TQFP-48,TQFP,wrong value
+L02,temperature_range,0 to 90 °C,0 to 90 °C,correct
+L04,component_name,16-bit HCS12 microcontroller,NOT_STATED,missed
+L04,part_number,MC9S12DP512,MC9S12DP512C,wrong value
+L04,voltage,4.5 to 5.25 V,4.5 to 5.25 V,correct
+L04,pin_count,112,112,correct
+L04,package_type,LQFP-112,LQFP,wrong value
+L04,temperature_range,-40 to 85 °C,27 to 85 °C,wrong value
+L05,component_name,Arm Cortex-M23 microcontroller,Renesas Microcontrollers,wrong value
+L05,part_number,R7FA2L1AB2DFL,R7FA2L1AB2DFL,correct
+L05,voltage,1.6 to 5.5 V,1.8 to 5.5 V,wrong value
+L05,pin_count,48,48,correct
+L05,package_type,LQFP-48,LQFP,wrong value
+L05,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L06,component_name,Arm Cortex-M0+ 32-bit MCU,"Arm® Cortex®-M0+ 32-bit MCU, up to 128 KB Flash, 36 KB RAM",correct
+L06,part_number,STM32G071RBT6,STM32G071RB,correct
+L06,voltage,1.7 to 3.6 V,3.6 V,wrong value
+L06,pin_count,64,64,correct
+L06,package_type,LQFP64,LQFP64,correct
+L06,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L08,component_name,Dual full-bridge PWM motor driver,Dual Full-Bridge PWM Motor Driver,correct
+L08,part_number,A4970SLBTR-T,A4970SLBTR-T,correct
+L08,voltage,7.45 to 45 V,4.75 to 5.25 V,skipped (unsure label)
+L08,pin_count,24,24,correct
+L08,package_type,24-pin batwing SOICW,SOICW,wrong value
+L08,temperature_range,-20 to 85 °C,-40 to 105 °C,wrong value
+L10,component_name,Load switch,5V SINGLE CHANNEL PROGRAMMABLE LOAD SWITCH,correct
+L10,part_number,AP22800HB-7,AP22800HB-7,correct
+L10,voltage,1.5 to 5.5 V,6 V,wrong value
+L10,pin_count,8,8,correct
+L10,package_type,U-DFN2116-8,U-DFN2116-8,correct
+L10,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L11,component_name,Off-line CV/CC flyback switcher IC,"Primary Switch, Synchronous Rectification and",wrong value
+L11,part_number,INN3675C,INN3675C,correct
+L11,voltage,85 to 265 VAC,4000 VAC,skipped (unsure label)
+L11,pin_count,24,5,skipped (unsure label)
+L11,package_type,InSOP-24D,InSOP-24D,correct
+L11,temperature_range,-40 to 105 °C,-40 to 105 °C,correct
+L12,component_name,Fixed output LDO regulator,500 mA Fixed Output LDO Regulators,correct
+L12,part_number,BD433S5FP-CE2,BD433S5FP-CE2,correct
+L12,voltage,3.0 to 42 V,45 V,wrong value
+L12,pin_count,3,3,skipped (unsure label)
+L12,package_type,TO252-3,TO252-3,correct
+L12,temperature_range,-40 to 150 °C,-40 to 150 °C,correct
+L13,component_name,Brushed DC motor driver,N-channel H-bridge brushed DC motor driver,correct
+L13,part_number,DRV8231DSGR,DRV8231DSGR,correct
+L13,voltage,4.5 to 33 V,2 V,wrong value
+L13,pin_count,8,8,correct
+L13,package_type,WSON-8,WSON,wrong value
+L13,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L14,component_name,Sensorless PWM driver for 3-phase brushless motors,Motors,wrong value
+L14,part_number,TB67B008FTG,TB67B008FTG,correct
+L14,voltage,5.5 to 22 V,25 V,wrong value
+L14,pin_count,24,8,wrong value
+L14,package_type,WQFN24,WQFN24,correct
+L14,temperature_range,-40 to 105 °C,-40 to 105 °C,correct
+L15,component_name,Low-dropout voltage regulator,"contains a voltage reference unit, an error amplifier, a PMOS power",wrong value
+L15,part_number,NCP551SN33T1G,NCP551SN33T1G,correct
+L15,voltage,0 to 12 V,1 to 12 V,wrong value
+L15,pin_count,5,5,correct
+L15,package_type,TSOP-5,TSOP-5,correct
+L15,temperature_range,-40 to 85 °C,NOT_STATED,missed
+L18,component_name,Smart high-side driver,"TPS4810-Q1 100V Automotive Low IQ, Back-to-Back MOSFET Smart High Side Driver",correct
+L18,part_number,TPS48100QDGXRQ1,TPS48100QDGXRQ1,correct
+L18,voltage,3.5 to 95 V,3.5 to 95 V,correct
+L18,pin_count,19,19,correct
+L18,package_type,VSSOP-19,VSSOP,correct
+L18,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L20,component_name,Single unbuffered inverter,Unbuffered inverter,correct
+L20,part_number,74LVC1GU04GW,74LVC1GU04GW,correct
+L20,voltage,1.65 to 5.5 V,1.65 to 2.7 V,wrong value
+L20,pin_count,5,5,correct
+L20,package_type,TSSOP5,TSSOP5,correct
+L20,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L22,component_name,Wi-Fi and Bluetooth 5 module,On-board PCB antenna or external antenna connector,wrong value
+L22,part_number,ESP8684-MINI-1-H4X,ESP8684-MINI-1-H4X,correct
+L22,voltage,3.0 to 3.6 V,3 to 3.6 V,correct
+L22,pin_count,53,3,skipped (unsure label)
+L22,package_type,NOT_STATED,NOT_STATED,skipped (unsure label)
+L22,temperature_range,-40 to 105 °C,-40 to 105 °C,correct
+L24,component_name,Bluetooth 5 module,Embedded inductors for DCDC converter,wrong value
+L24,part_number,BT832,BT832,correct
+L24,voltage,1.7 to 3.6 V,1.7 to 3.6 V,correct
+L24,pin_count,40,NOT_STATED,skipped (unsure label)
+L24,package_type,Castellated/LGA module,LGA,skipped (unsure label)
+L24,temperature_range,-40 to 85 °C,NOT_STATED,missed
+L26,component_name,RF low noise amplifier,Low Noise Amplifier,correct
+L26,part_number,MML09211HT1,MML09211HT1,correct
+L26,voltage,5 V,6 V,wrong value
+L26,pin_count,8,NOT_STATED,missed
+L26,package_type,DFN-8,DFN 2,wrong value
+L26,temperature_range,max 175 °C,NOT_STATED,missed
+L29,component_name,USB 3.0 camera controller,bridge controller,wrong value
+L29,part_number,CYUSB3064-BZXC,CYUSB3064-BZXC,correct
+L29,voltage,1.15 to 1.25 V,1.15 to 1.25 V,correct
+L29,pin_count,121,121,correct
+L29,package_type,BGA-121,BGA,correct
+L29,temperature_range,0 to 70 °C,0 to 70 °C,correct
+L30,component_name,White SMD LED,CLM3C-WKW/MKW: PLCC2 1 IN 1 SMD LED,correct
+L30,part_number,CLM3C-WKW,CLM3C-WKW-CWbYa453,skipped (unsure label)
+L30,voltage,3.2 V,NOT_STATED,missed
+L30,pin_count,2,2,correct
+L30,package_type,PLCC2,PLCC2,correct
+L30,temperature_range,-40 to 100 °C,-40 to 100 °C,correct
+L31,component_name,Schottky barrier rectifier,Barrier Rectifier,correct
+L31,part_number,SM5819L2,SM5819L2,correct
+L31,voltage,40 V,NOT_STATED,missed
+L31,pin_count,2,2,correct
+L31,package_type,DFN1006-2,DFN1006-2,correct
+L31,temperature_range,-55 to 150 °C,-55 to 150 °C,correct
+L32,component_name,Schottky barrier triple diode,Schottky barrier triple diode in ultra small SOT666 package,correct
+L32,part_number,BAT54VV,BAT54VV,correct
+L32,voltage,30 V,NOT_STATED,missed
+L32,pin_count,6,6,correct
+L32,package_type,SOT666,SOT666,correct
+L32,temperature_range,-65 to 125 °C,-65 to 125 °C,correct
+L33,component_name,Photocoupler,HIGH ISOLATION VOLTAGE SOP PHOTOCOUPLER,correct
+L33,part_number,PS2705A-1-F3-A,PS2705A-1-F3-A,correct
+L33,voltage,3750 VAC,750 V,wrong value
+L33,pin_count,4,NOT_STATED,missed
+L33,package_type,SOP,NOT_STATED,missed
+L33,temperature_range,-55 to 100 °C,NOT_STATED,missed
+L34,component_name,N-channel MOSFET,Motor Drivers,wrong value
+L34,part_number,TPN2R304PL,TPN2R304PL,correct
+L34,voltage,40 V,NOT_STATED,missed
+L34,pin_count,8,NOT_STATED,missed
+L34,package_type,TSON Advance,TSON,wrong value
+L34,temperature_range,max 175 °C,NOT_STATED,missed
+L35,component_name,Digital humidity and temperature sensor,Humidity and Temperature Sensor,correct
+L35,part_number,SHT30-DIS-B2.5KS,SHT30-DIS-B2.5kS,correct
+L35,voltage,2.15 to 5.5 V,2.15 to 5.5 V,correct
+L35,pin_count,8,8,correct
+L35,package_type,DFN-8,DFN,wrong value
+L35,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L36,component_name,6-axis IMU,Embedded temperature sensor,wrong value
+L36,part_number,LSM6DSV32XTR,LSM6DSV32XTR,correct
+L36,voltage,1.71 to 3.6 V,1.71 to 3.6 V,correct
+L36,pin_count,14,14,correct
+L36,package_type,LGA-14L,LGA-14L,correct
+L36,temperature_range,-40 to 85 °C,NOT_STATED,missed
+L37,component_name,IR sensor module,"IR Sensor Module for Reflective Sensor, Light Barrier",correct
+L37,part_number,TSSP93038DF1PZA,TSSP93038DF1PZA,correct
+L37,voltage,2.0 to 3.6 V,2 to 3.6 V,correct
+L37,pin_count,3,NOT_STATED,missed
+L37,package_type,Minimold,Minimold,correct
+L37,temperature_range,-25 to 85 °C,-25 to 85 °C,correct
+L38,component_name,Global shutter CMOS image sensor,CMOS Image Sensors,correct
+L38,part_number,NOIX1SF012KB,NOIX1SF012KBLTI,wrong value
+L38,voltage,1.2 V,1.2 V,correct
+L38,pin_count,163,163,correct
+L38,package_type,CLGA-163,CLGA163,correct
+L38,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L39,component_name,Metal plate shunt resistor,Metal Plate Shunt Resistors <Ultra Low ohmic>,correct
+L39,part_number,PMR18EZP,PMR18 EZP,correct
+L39,voltage,NOT_STATED,NOT_STATED,correct abstention
+L39,pin_count,NOT_APPLICABLE,10,invented
+L39,package_type,NOT_STATED,NOT_STATED,skipped (unsure label)
+L39,temperature_range,-55 to 155 °C,-55 to 70 °C,skipped (unsure label)
+L40,component_name,Array chip resistor,ARRAY CHIP RESISTORS,correct
+L40,part_number,YC124,NOT_STATED,missed
+L40,voltage,25 V,NOT_STATED,missed
+L40,pin_count,NOT_APPLICABLE,358,skipped (unsure label)
+L40,package_type,124,NOT_STATED,skipped (unsure label)
+L40,temperature_range,-55 to 155 °C,NOT_STATED,skipped (unsure label)
+L41,component_name,Class Y2 EMI suppression capacitor,NOT_STATED,missed
+L41,part_number,PME271Y422M,PME271Y422M,correct
+L41,voltage,250 VAC,250 VAC,correct
+L41,pin_count,NOT_APPLICABLE,NOT_STATED,correct abstention
+L41,package_type,NOT_STATED,NOT_STATED,correct abstention
+L41,temperature_range,-40 to 100 °C,-40 to 100 °C,correct
+L42,component_name,Multilayer ceramic capacitor,The data is reference only. Electrical characteristics vary depending on environment or measurement condition,wrong value
+L42,part_number,TMK105BJ104KV-F,TMK105BJ104KV-F,correct
+L42,voltage,25 V,25 V,correct
+L42,pin_count,NOT_APPLICABLE,NOT_STATED,correct abstention
+L42,package_type,0402,1005,correct
+L42,temperature_range,-55 to 85 °C,-55 to 85 °C,correct
+L44,component_name,32.768 kHz SMD quartz crystal,Automotive SMD Crystal JTX310,correct
+L44,part_number,JTX310,Q 0.032768-JTX310-12.5-20-T1,wrong value
+L44,voltage,NOT_APPLICABLE,NOT_STATED,correct abstention
+L44,pin_count,NOT_APPLICABLE,NOT_STATED,correct abstention
+L44,package_type,NOT_STATED,NOT_STATED,correct abstention
+L44,temperature_range,-40 to 85 °C,NOT_STATED,missed
+L45,component_name,Modular jack 8P8C,NOT_STATED,missed
+L45,part_number,GMJXHT-MM-S-88,NOT_STATED,missed
+L45,voltage,125 V,NOT_STATED,missed
+L45,pin_count,8,NOT_STATED,missed
+L45,package_type,NOT_APPLICABLE,NOT_STATED,correct abstention
+L45,temperature_range,-40 to 85 °C,NOT_STATED,missed
+L46,component_name,DDR3 DIMM socket,NOT_STATED,missed
+L46,part_number,1932000,NOT_STATED,skipped (unsure label)
+L46,voltage,NOT_STATED,NOT_STATED,correct abstention
+L46,pin_count,240,NOT_STATED,missed
+L46,package_type,NOT_APPLICABLE,NOT_STATED,correct abstention
+L46,temperature_range,NOT_STATED,NOT_STATED,correct abstention
+L49,component_name,Tactile switch,For reference  参考,wrong value
+L49,part_number,SKRKAHE020,SKRKAHE020,correct
+L49,voltage,1 to 12 V,12 V,wrong value
+L49,pin_count,NOT_STATED,NOT_STATED,skipped (unsure label)
+L49,package_type,NOT_APPLICABLE,NOT_STATED,skipped (unsure label)
+L49,temperature_range,-40 to 85 °C,-40 to 85 °C,correct

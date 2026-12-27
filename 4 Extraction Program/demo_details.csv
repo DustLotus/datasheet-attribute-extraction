@@ -1,0 +1,85 @@
+﻿id,attribute,label,prediction,outcome
+L01,component_name,eMMC 5.1 embedded flash memory,eMMC 5.1 embedded flash memory,correct
+L01,part_number,EMMC64G-TY29-5B101,EMMC64G-TY29-5B101,correct
+L01,voltage,3.3 V,3.3 V,correct
+L01,pin_count,153,153,correct
+L01,package_type,FBGA153,FBGA153,correct
+L01,temperature_range,-25 to 85 °C,-25 to 85 °C,correct
+L04,component_name,16-bit HCS12 microcontroller,16-bit microcontroller,correct
+L04,part_number,MC9S12DP512,MC9S12DP512CPV,wrong value
+L04,voltage,5 V,4.5 to 5.25 V,correct
+L04,pin_count,112,112,correct
+L04,package_type,LQFP-112,LQFP-112,correct
+L04,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L10,component_name,Load switch,Programmable load switch,correct
+L10,part_number,AP22800HB-7,AP22800HB-7,correct
+L10,voltage,1.5 to 5.5 V,1.5 to 5.5 V,correct
+L10,pin_count,8,8,correct
+L10,package_type,U-DFN2116-8,U-DFN2116-8,correct
+L10,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L13,component_name,Brushed DC motor driver,Brushed DC motor driver,correct
+L13,part_number,DRV8231DSGR,DRV8231DSGR,correct
+L13,voltage,4.5 to 33 V,4.5 to 33 V,correct
+L13,pin_count,8,8,correct
+L13,package_type,WSON-8,WSON-8,correct
+L13,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L16,component_name,H-bridge motor driver,H-bridge driver,correct
+L16,part_number,TPM8837E-DF4R,TPM8837E-DF4R,correct
+L16,voltage,2 to 11 V,2 to 11 V,correct
+L16,pin_count,8,8,correct
+L16,package_type,DFN2X2-8,DFN2X2-8,correct
+L16,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L19,component_name,Power MOSFET gate driver,MOSFET driver,correct
+L19,part_number,MCP1401T-E/OT,MCP1401T-E/OT,correct
+L19,voltage,4.5 to 18 V,4.5 to 18 V,correct
+L19,pin_count,5,5,correct
+L19,package_type,SOT-23-5,SOT-23-5,correct
+L19,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L26,component_name,RF low noise amplifier,Low noise amplifier,correct
+L26,part_number,MML09211HT1,MML09211HT1,correct
+L26,voltage,5 V,5 V,correct
+L26,pin_count,3,8,wrong value
+L26,package_type,SOT-89,DFN 2x2-8,wrong value
+L26,temperature_range,Up to 86 °C (case),max 175 °C,wrong value
+L29,component_name,USB 3.0 camera controller,MIPI CSI-2 to USB 3.0 bridge controller,correct
+L29,part_number,CYUSB3064-BZXC,CYUSB3064-BZXC,correct
+L29,voltage,1.2 V,1.15 to 1.25 V,correct
+L29,pin_count,121,121,correct
+L29,package_type,BGA-121,BGA-121,correct
+L29,temperature_range,0 to 70 °C,0 to 70 °C,correct
+L32,component_name,Schottky barrier triple diode,Schottky barrier triple diode,correct
+L32,part_number,"BAT54VV,115",BAT54VV,correct
+L32,voltage,30 V,30 V,correct
+L32,pin_count,6,6,correct
+L32,package_type,SOT666,SOT666,correct
+L32,temperature_range,-65 to 150 °C,-65 to 125 °C,wrong value
+L35,component_name,Digital humidity and temperature sensor,Humidity and temperature sensor,correct
+L35,part_number,SHT30-DIS-B2.5KS,SHT30-DIS-B2.5kS,correct
+L35,voltage,2.15 to 5.5 V,2.15 to 5.5 V,correct
+L35,pin_count,8,8,correct
+L35,package_type,DFN-8,DFN-8,correct
+L35,temperature_range,-40 to 125 °C,-40 to 125 °C,correct
+L38,component_name,Global shutter CMOS image sensor,Global shutter CMOS image sensor,correct
+L38,part_number,NOIX1SF012KB-LTI,NOIX1SF012KBLTI,correct
+L38,voltage,1.2 V,2.8 V,correct
+L38,pin_count,163,163,correct
+L38,package_type,CLGA-163,CLGA-163,correct
+L38,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L41,component_name,Class Y2 EMI suppression capacitor,"EMI suppression capacitor, class Y2",correct
+L41,part_number,PME271Y422MR30,PME271Y422MR30,correct
+L41,voltage,250 VAC,250 VAC,correct
+L41,pin_count,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L41,package_type,Radial THT,NOT_STATED,missed
+L41,temperature_range,-40 to 100 °C,-40 to 100 °C,correct
+L44,component_name,32.768 kHz SMD quartz crystal,SMD tuning fork crystal,correct
+L44,part_number,Q 0.032768-JTX310-12.5-20-T1-HMR-50K-LF,"Q 0,032768-JTX310-12,5-20-T1-HMR-50K-LF",correct
+L44,voltage,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L44,pin_count,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L44,package_type,SMD 3.2x1.5 mm,NOT_STATED,missed
+L44,temperature_range,-40 to 85 °C,-40 to 85 °C,correct
+L47,component_name,20 mm coin cell battery retainer,Surface mount battery retainer contact,correct
+L47,part_number,BC-2003-TR,BC-2003-TR,correct
+L47,voltage,NOT_APPLICABLE,NOT_APPLICABLE,correct abstention
+L47,pin_count,NOT_APPLICABLE,NOT_STATED,correct abstention
+L47,package_type,SMD Retainer,NOT_APPLICABLE,missed
+L47,temperature_range,NOT_STATED,NOT_STATED,correct abstention

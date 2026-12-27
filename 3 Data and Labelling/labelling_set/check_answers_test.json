@@ -1,0 +1,1010 @@
+{
+ "L02|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "CPLD",
+  "saved": "2026-11-29T21:44:37"
+ },
+ "L02|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "LC4032V-75TN48C",
+  "saved": "2026-11-29T22:02:31"
+ },
+ "L02|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3.0 to 3.6 V",
+  "saved": "2026-11-29T22:18:09"
+ },
+ "L02|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "48",
+  "saved": "2026-11-29T22:18:58"
+ },
+ "L02|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TQFP-48",
+  "saved": "2026-11-29T22:28:42"
+ },
+ "L02|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "0 to 90 °C",
+  "saved": "2026-11-29T22:26:23"
+ },
+ "L05|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Arm Cortex-M23 microcontroller",
+  "saved": "2026-11-29T22:27:33"
+ },
+ "L05|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "R7FA2L1AB2DFL",
+  "saved": "2026-11-29T22:28:01"
+ },
+ "L05|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "1.6 to 5.5 V",
+  "saved": "2026-11-29T22:28:16"
+ },
+ "L05|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "48",
+  "saved": "2026-11-29T22:28:25"
+ },
+ "L05|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "LQFP-48",
+  "saved": "2026-11-29T22:28:51"
+ },
+ "L05|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T22:29:04"
+ },
+ "L06|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Arm Cortex-M0+ 32-bit MCU",
+  "saved": "2026-11-29T22:29:44"
+ },
+ "L06|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "STM32G071RBT6",
+  "saved": "2026-11-29T22:36:01"
+ },
+ "L06|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "1.7 to 3.6 V",
+  "saved": "2026-11-29T22:33:12"
+ },
+ "L06|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "64",
+  "saved": "2026-11-29T22:34:14"
+ },
+ "L06|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "LQFP64",
+  "saved": "2026-11-29T22:35:20"
+ },
+ "L06|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T22:35:33"
+ },
+ "L08|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Dual full-bridge PWM motor driver",
+  "saved": "2026-11-29T22:36:10"
+ },
+ "L08|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "A4970SLBTR-T",
+  "saved": "2026-11-29T22:36:19"
+ },
+ "L08|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "45 V",
+  "saved": "2026-11-29T22:36:41"
+ },
+ "L08|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "24",
+  "saved": "2026-11-29T22:36:49"
+ },
+ "L08|package_type": {
+  "answer": "no",
+  "value": "24-pin batwing SOICW",
+  "note": null,
+  "label_value": "SOICW-24",
+  "saved": "2026-11-29T22:37:54"
+ },
+ "L08|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-20 to 85 °C",
+  "saved": "2026-11-29T22:38:21"
+ },
+ "L11|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Off-line CV/CC flyback switcher IC",
+  "saved": "2026-11-29T22:38:30"
+ },
+ "L11|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "INN3675C",
+  "saved": "2026-11-29T22:38:36"
+ },
+ "L11|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "85 to 265 VAC",
+  "saved": "2026-11-29T22:39:02"
+ },
+ "L11|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "24",
+  "saved": "2026-11-29T22:39:40"
+ },
+ "L11|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "InSOP-24D",
+  "saved": "2026-11-29T22:39:57"
+ },
+ "L11|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 105 °C",
+  "saved": "2026-11-29T22:41:04"
+ },
+ "L12|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Fixed output LDO regulator",
+  "saved": "2026-11-29T22:43:47"
+ },
+ "L12|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "BD433S5FP-CE2",
+  "saved": "2026-11-29T22:43:53"
+ },
+ "L12|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3.0 to 42 V",
+  "saved": "2026-11-29T22:44:49"
+ },
+ "L12|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3",
+  "saved": "2026-11-29T22:52:28"
+ },
+ "L12|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TO252-3",
+  "saved": "2026-11-29T22:52:35"
+ },
+ "L12|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 150 °C",
+  "saved": "2026-11-29T22:52:50"
+ },
+ "L14|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Sensorless PWM driver for 3-phase brushless motors",
+  "saved": "2026-11-29T22:52:54"
+ },
+ "L14|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TB67B008FTG",
+  "saved": "2026-11-29T22:52:56"
+ },
+ "L14|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "5.5 to 22 V",
+  "saved": "2026-11-29T22:54:54"
+ },
+ "L14|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "24",
+  "saved": "2026-11-29T22:55:13"
+ },
+ "L14|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "WQFN24",
+  "saved": "2026-11-29T22:55:18"
+ },
+ "L14|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 105 °C",
+  "saved": "2026-11-29T22:55:38"
+ },
+ "L15|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Low-dropout voltage regulator",
+  "saved": "2026-11-29T23:00:01"
+ },
+ "L15|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NCP551SN33T1G",
+  "saved": "2026-11-29T23:00:13"
+ },
+ "L15|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "0 to 12 V",
+  "saved": "2026-11-29T23:00:31"
+ },
+ "L15|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "5",
+  "saved": "2026-11-29T23:00:58"
+ },
+ "L15|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TSOP-5",
+  "saved": "2026-11-29T23:01:00"
+ },
+ "L15|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T23:01:16"
+ },
+ "L18|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Smart high-side driver",
+  "saved": "2026-11-29T23:01:27"
+ },
+ "L18|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TPS48100QDGXRQ1",
+  "saved": "2026-11-29T23:01:37"
+ },
+ "L18|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3.5 to 95 V",
+  "saved": "2026-11-29T23:01:50"
+ },
+ "L18|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "19",
+  "saved": "2026-11-29T23:03:34"
+ },
+ "L18|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "VSSOP-19",
+  "saved": "2026-11-29T23:03:43"
+ },
+ "L18|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 125 °C",
+  "saved": "2026-11-29T23:03:47"
+ },
+ "L20|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Single unbuffered inverter",
+  "saved": "2026-11-29T23:03:50"
+ },
+ "L20|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "74LVC1GU04GW",
+  "saved": "2026-11-29T23:03:52"
+ },
+ "L20|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "1.65 to 5.5 V",
+  "saved": "2026-11-29T23:03:56"
+ },
+ "L20|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "5",
+  "saved": "2026-11-29T23:04:39"
+ },
+ "L20|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TSSOP5",
+  "saved": "2026-11-29T23:04:43"
+ },
+ "L20|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 125 °C",
+  "saved": "2026-11-29T23:04:48"
+ },
+ "L22|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Wi-Fi and Bluetooth 5 module",
+  "saved": "2026-11-29T23:04:58"
+ },
+ "L22|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "ESP8684-MINI-1-H4X",
+  "saved": "2026-11-29T23:05:08"
+ },
+ "L22|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3.0 to 3.6 V",
+  "saved": "2026-11-29T23:05:13"
+ },
+ "L22|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "53",
+  "saved": "2026-11-29T23:09:32"
+ },
+ "L22|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_STATED",
+  "saved": "2026-11-29T23:10:08"
+ },
+ "L22|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 105 °C",
+  "saved": "2026-11-29T23:10:12"
+ },
+ "L24|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Bluetooth 5 module",
+  "saved": "2026-11-29T23:10:16"
+ },
+ "L24|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "BT832",
+  "saved": "2026-11-29T23:10:18"
+ },
+ "L24|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "1.7 to 3.6 V",
+  "saved": "2026-11-29T23:15:07"
+ },
+ "L24|pin_count": {
+  "answer": "no",
+  "value": "32",
+  "note": null,
+  "label_value": "40",
+  "saved": "2026-11-29T23:16:34"
+ },
+ "L24|package_type": {
+  "answer": "no",
+  "value": "NOT_STATED",
+  "note": null,
+  "label_value": "Castellated/LGA module",
+  "saved": "2026-11-29T23:19:22"
+ },
+ "L24|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T23:19:38"
+ },
+ "L30|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "White SMD LED",
+  "saved": "2026-11-29T23:19:40"
+ },
+ "L30|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "CLM3C-WKW",
+  "saved": "2026-11-29T23:19:56"
+ },
+ "L30|voltage": {
+  "answer": "no",
+  "value": "3.2 to 4.0 V",
+  "note": null,
+  "label_value": "3.2 V",
+  "saved": "2026-11-29T23:20:53"
+ },
+ "L30|pin_count": {
+  "answer": "unsure",
+  "value": null,
+  "note": null,
+  "label_value": "2",
+  "saved": "2026-11-29T23:22:03"
+ },
+ "L30|package_type": {
+  "answer": "unsure",
+  "value": null,
+  "note": null,
+  "label_value": "PLCC2",
+  "saved": "2026-11-29T23:22:25"
+ },
+ "L30|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 100 °C",
+  "saved": "2026-11-29T23:22:33"
+ },
+ "L31|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Schottky barrier rectifier",
+  "saved": "2026-11-29T23:22:38"
+ },
+ "L31|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "SM5819L2",
+  "saved": "2026-11-29T23:22:40"
+ },
+ "L31|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "40 V",
+  "saved": "2026-11-29T23:22:43"
+ },
+ "L31|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "2",
+  "saved": "2026-11-29T23:22:55"
+ },
+ "L31|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "DFN1006-2",
+  "saved": "2026-11-29T23:23:12"
+ },
+ "L31|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-55 to 150 °C",
+  "saved": "2026-11-29T23:23:17"
+ },
+ "L33|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Photocoupler",
+  "saved": "2026-11-29T23:23:23"
+ },
+ "L33|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "PS2705A-1-F3-A",
+  "saved": "2026-11-29T23:23:36"
+ },
+ "L33|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3750 VAC",
+  "saved": "2026-11-29T23:24:20"
+ },
+ "L33|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "4",
+  "saved": "2026-11-29T23:24:23"
+ },
+ "L33|package_type": {
+  "answer": "no",
+  "value": "SOP",
+  "note": null,
+  "label_value": "SOP-4",
+  "saved": "2026-11-29T23:24:54"
+ },
+ "L33|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-55 to 100 °C",
+  "saved": "2026-11-29T23:24:59"
+ },
+ "L34|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "N-channel MOSFET",
+  "saved": "2026-11-29T23:25:21"
+ },
+ "L34|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TPN2R304PL",
+  "saved": "2026-11-29T23:25:23"
+ },
+ "L34|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "40 V",
+  "saved": "2026-11-29T23:25:33"
+ },
+ "L34|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "8",
+  "saved": "2026-11-29T23:25:36"
+ },
+ "L34|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TSON Advance",
+  "saved": "2026-11-29T23:25:43"
+ },
+ "L34|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "max 175 °C",
+  "saved": "2026-11-29T23:25:47"
+ },
+ "L36|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "6-axis IMU",
+  "saved": "2026-11-29T23:25:51"
+ },
+ "L36|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "LSM6DSV32XTR",
+  "saved": "2026-11-29T23:25:54"
+ },
+ "L36|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "1.71 to 3.6 V",
+  "saved": "2026-11-29T23:25:57"
+ },
+ "L36|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "14",
+  "saved": "2026-11-29T23:26:16"
+ },
+ "L36|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "LGA-14L",
+  "saved": "2026-11-29T23:26:24"
+ },
+ "L36|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T23:26:27"
+ },
+ "L37|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "IR sensor module",
+  "saved": "2026-11-29T23:26:30"
+ },
+ "L37|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "TSSP93038DF1PZA",
+  "saved": "2026-11-29T23:26:32"
+ },
+ "L37|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "2.0 to 3.6 V",
+  "saved": "2026-11-29T23:26:38"
+ },
+ "L37|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "3",
+  "saved": "2026-11-29T23:26:40"
+ },
+ "L37|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Minimold",
+  "saved": "2026-11-29T23:26:41"
+ },
+ "L37|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-25 to 85 °C",
+  "saved": "2026-11-29T23:26:49"
+ },
+ "L39|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Metal plate shunt resistor",
+  "saved": "2026-11-29T23:26:53"
+ },
+ "L39|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "PMR18EZP",
+  "saved": "2026-11-29T23:26:54"
+ },
+ "L39|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_STATED",
+  "saved": "2026-11-29T23:27:22"
+ },
+ "L39|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_APPLICABLE",
+  "saved": "2026-11-29T23:27:35"
+ },
+ "L39|package_type": {
+  "answer": "no",
+  "value": "EZP",
+  "note": null,
+  "label_value": "NOT_STATED",
+  "saved": "2026-11-29T23:28:05"
+ },
+ "L39|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-55 to 155 °C",
+  "saved": "2026-11-29T23:28:08"
+ },
+ "L40|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Array chip resistor",
+  "saved": "2026-11-29T23:28:14"
+ },
+ "L40|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "YC124",
+  "saved": "2026-11-29T23:28:17"
+ },
+ "L40|voltage": {
+  "answer": "no",
+  "value": "NOT_STATED",
+  "note": null,
+  "label_value": "25 V",
+  "saved": "2026-11-29T23:28:49"
+ },
+ "L40|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_APPLICABLE",
+  "saved": "2026-11-29T23:29:13"
+ },
+ "L40|package_type": {
+  "answer": "no",
+  "value": "Paper taping reel",
+  "note": null,
+  "label_value": "124",
+  "saved": "2026-11-29T23:30:08"
+ },
+ "L40|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-55 to 155 °C",
+  "saved": "2026-11-29T23:30:15"
+ },
+ "L42|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Multilayer ceramic capacitor",
+  "saved": "2026-11-29T23:30:25"
+ },
+ "L42|part_number": {
+  "answer": "no",
+  "value": "MLAST105SB5104KFNA01",
+  "note": null,
+  "label_value": "TMK105BJ104KV-F",
+  "saved": "2026-11-29T23:30:49"
+ },
+ "L42|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "25 V",
+  "saved": "2026-11-29T23:31:03"
+ },
+ "L42|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_APPLICABLE",
+  "saved": "2026-11-29T23:31:19"
+ },
+ "L42|package_type": {
+  "answer": "no",
+  "value": "Taping Paper 10000pcs",
+  "note": null,
+  "label_value": "0402",
+  "saved": "2026-11-29T23:31:48"
+ },
+ "L42|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-55 to 85 °C",
+  "saved": "2026-11-29T23:31:52"
+ },
+ "L45|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Modular jack 8P8C",
+  "saved": "2026-11-29T23:35:25"
+ },
+ "L45|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "GMJXHT-MM-S-88",
+  "saved": "2026-11-29T23:35:29"
+ },
+ "L45|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "125 V",
+  "saved": "2026-11-29T23:35:41"
+ },
+ "L45|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "8",
+  "saved": "2026-11-29T23:35:46"
+ },
+ "L45|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_APPLICABLE",
+  "saved": "2026-11-29T23:36:00"
+ },
+ "L45|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T23:36:13"
+ },
+ "L46|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "DDR3 DIMM socket",
+  "saved": "2026-11-29T23:36:42"
+ },
+ "L46|part_number": {
+  "answer": "unsure",
+  "value": null,
+  "note": null,
+  "label_value": "1932000",
+  "saved": "2026-11-29T23:40:46"
+ },
+ "L46|voltage": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_STATED",
+  "saved": "2026-11-29T23:39:10"
+ },
+ "L46|pin_count": {
+  "answer": "no",
+  "value": "48",
+  "note": null,
+  "label_value": "240",
+  "saved": "2026-11-29T23:40:04"
+ },
+ "L46|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_APPLICABLE",
+  "saved": "2026-11-29T23:41:49"
+ },
+ "L46|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_STATED",
+  "saved": "2026-11-29T23:41:54"
+ },
+ "L49|component_name": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "Tactile switch",
+  "saved": "2026-11-29T23:42:11"
+ },
+ "L49|part_number": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "SKRKAHE020",
+  "saved": "2026-11-29T23:42:16"
+ },
+ "L49|voltage": {
+  "answer": "no",
+  "value": "1 V to 12 V",
+  "note": null,
+  "label_value": "12 V",
+  "saved": "2026-11-29T23:42:42"
+ },
+ "L49|pin_count": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_STATED",
+  "saved": "2026-11-29T23:43:34"
+ },
+ "L49|package_type": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "NOT_APPLICABLE",
+  "saved": "2026-11-29T23:44:14"
+ },
+ "L49|temperature_range": {
+  "answer": "yes",
+  "value": null,
+  "note": null,
+  "label_value": "-40 to 85 °C",
+  "saved": "2026-11-29T23:44:24"
+ }
+}

@@ -1,0 +1,10 @@
+.env
+.env.txt
+*.pdf
+__pycache__/
+cache/
+uploads/
+datasheet_dataset/
+Bojay Data*/
+case_study_bojay*
+~$*
